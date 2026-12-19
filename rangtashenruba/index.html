@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让他深入_80年代H_复古情调品牌_深度体验</title>
+<meta name="description" content="让他深入，80年代H复古情调生活品牌官方网站，汇集复古影像、声音、材质与故事，介绍品牌理念、产品系列与线下体验空间。">
+<meta name="keywords" content="让他深入,80年代H,复古情调,复古生活,品牌官网">
+<meta name="theme-color" content="#1b2a4a">
+<meta property="og:title" content="让他深入_80年代H_复古情调品牌_深度体验">
+<meta property="og:description" content="让他深入，80年代H复古情调生活品牌官方网站，介绍品牌理念、产品系列与线下体验空间。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.rangtashenru-h80.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "让他深入 80年代H",
+  "alternateName": "让他深入",
+  "url": "https://www.rangtashenru-h80.example/",
+  "description": "让他深入，80年代H复古情调生活品牌，专注复古影像、声音、材质与线下体验空间。",
+  "logo": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=200&h=200&fit=crop",
+  "foundingDate": "2008",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.instagram.com/",
+    "https://www.weibo.com/"
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-soft:#3f4a63;
+  --brand:#2f4b8f;
+  --brand-deep:#1b2f5e;
+  --brand-light:#e6ecf8;
+  --accent:#d9843b;
+  --accent-soft:#fbe8d5;
+  --paper:#f4f6fb;
+  --paper-2:#e9edf6;
+  --line:#cfd7e6;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,47,94,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);text-decoration:none;
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;
+  display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;border-radius:10px;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,75,143,.35);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em;}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  text-decoration:none;color:var(--ink-soft);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-light);color:var(--brand-deep);}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;font-size:1rem;color:var(--brand-deep);
+}
+.search-box{display:flex;gap:.35rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.42rem .9rem;font-size:.88rem;width:9.5rem;color:var(--ink);
+  transition:width .25s,border-color .2s;
+}
+.search-box input:focus{width:12rem;border-color:var(--brand);}
+
+@media (max-width:1024px){
+  .search-box input{width:7.5rem;}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .9rem;}
+  .header-actions{display:flex;gap:.5rem;align-items:center;}
+  .search-box input{width:6.5rem;}
+}
+@media (max-width:560px){
+  .search-box{display:none;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b2f5e 0%,#2f4b8f 55%,#4a63a8 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 300px at 15% 20%,rgba(217,132,59,.35),transparent 70%),
+    radial-gradient(500px 320px at 85% 80%,rgba(255,255,255,.14),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{color:#ffd7ae;font-style:normal;}
+.hero p.lead{
+  font-size:clamp(1rem,1.7vw,1.12rem);color:#e4ebfa;margin:0 0 1.6rem;max-width:34em;
+}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.7rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.8rem;letter-spacing:.06em;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .75rem;border-radius:999px;color:#f0f4ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;text-decoration:none;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:none;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,132,59,.42);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,132,59,.5);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+.hero-media{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 24px 50px rgba(10,20,45,.45);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-media .badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(15,25,48,.78);color:#fff;font-size:.78rem;
+  padding:.4rem .85rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);
+  backdrop-filter:blur(4px);
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-media{order:-1;}
+}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.8rem) 0;}
+.section-head{max-width:44em;margin-bottom:2.2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,3vw,2.1rem);margin:0 0 .7rem;line-height:1.3;color:var(--brand-deep);
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.bg-alt{background:var(--white);}
+
+/* Concept grid */
+.concept-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;
+}
+.concept-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.bg-alt .concept-card{background:var(--paper);}
+.concept-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b7c4dc;}
+.concept-card .num{
+  display:inline-grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:9px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:.9rem;margin-bottom:.9rem;
+}
+.concept-card h3{margin:0 0 .55rem;font-size:1.08rem;color:var(--brand-deep);}
+.concept-card p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+@media (max-width:860px){.concept-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.concept-grid{grid-template-columns:1fr;}}
+
+/* Filter + cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.filter-chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.82rem;color:var(--ink-soft);margin-left:auto;}
+.article-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.article-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.article-card figure{margin:0;overflow:hidden;background:var(--paper-2);}
+.article-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.article-card:hover img{transform:scale(1.06);}
+.article-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.article-body .tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.08em;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-light);padding:.2rem .6rem;border-radius:999px;
+}
+.article-body h3{margin:0;font-size:1.04rem;line-height:1.4;color:var(--brand-deep);}
+.article-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.85rem;
+  border-top:1px dashed var(--line);
+}
+.mini-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .78rem;font-size:.78rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a2561a;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+@media (max-width:960px){.article-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.article-grid{grid-template-columns:1fr;}}
+
+/* Split feature */
+.split{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-media img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.split-text h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-deep);margin:0 0 .8rem;}
+.split-text p{color:var(--ink-soft);margin:0 0 .9rem;}
+.fact-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.55rem;}
+.fact-list li{
+  display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft);
+  background:var(--paper);border-radius:10px;padding:.55rem .8rem;border:1px solid var(--line);
+}
+.fact-list li b{color:var(--brand-deep);}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.5rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:.78rem;height:.78rem;
+  border-radius:50%;background:var(--white);border:3px solid var(--brand);
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-deep);}
+.tl-item time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.06em;}
+.tl-item p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:52em;}
+details.faq{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem .3rem;transition:border-color .2s,box-shadow .2s;
+}
+.bg-alt details.faq{background:var(--paper);}
+details.faq[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 1rem;font-weight:700;
+  color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"＋";color:var(--accent);font-weight:800;transition:transform .2s;flex:0 0 auto;
+}
+details.faq[open] summary::after{content:"－";}
+details.faq .faq-body{padding:0 1rem 1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+  background:var(--brand-deep);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);
+}
+.stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;color:#ffd7ae;}
+.stat span{font-size:.86rem;color:#cfdaf5;}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr;}}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(27,47,94,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.8vw,1.9rem);}
+.cta-band p{margin:0;color:#dbe5fa;font-size:.95rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.form-row input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;
+}
+.form-row input::placeholder{color:#cdd9f3;}
+.form-row input:focus{background:rgba(255,255,255,.2);outline:2px solid #ffd7ae;outline-offset:1px;}
+.form-msg{font-size:.85rem;margin-top:.7rem;min-height:1.2em;color:#ffd7ae;}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr;}}
+
+/* Footer */
+footer.site{
+  background:#141c30;color:#b9c5de;margin-top:0;padding:2.8rem 0 1.6rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.04em;}
+footer.site p{margin:0;font-size:.88rem;line-height:1.8;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer.site a{color:#b9c5de;text-decoration:none;font-size:.88rem;transition:color .2s;}
+footer.site a:hover{color:#ffd7ae;}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;
+  padding-top:1.2rem;font-size:.8rem;color:#8b9ab8;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.4rem;}}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 28px rgba(20,28,48,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,22,40,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--white);border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 26px 60px rgba(10,18,36,.45);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand-deep);font-size:1.15rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem;}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem;}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:var(--paper);
+}
+.modal textarea{min-height:6rem;resize:vertical;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff;}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="让他深入 80年代H 首页">
+      <span class="mark" aria-hidden="true">H80</span>
+      <span>让他深入<small>80年代H 复古情调</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">品牌理念</a></li>
+        <li><a href="#stories">影像故事</a></li>
+        <li><a href="#craft">材质工艺</a></li>
+        <li><a href="#line">产品系列</a></li>
+        <li><a href="#timeline">发展年表</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="sr-only" for="siteSearch">搜索影像故事</label>
+        <input id="siteSearch" type="search" placeholder="搜索故事关键词" autocomplete="off">
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <ul class="hero-tags">
+          <li>80年代H 复古情调</li>
+          <li>品牌官网</li>
+          <li>影像 · 声音 · 材质</li>
+        </ul>
+        <h1 id="heroTitle">让他深入，把<em>80年代H</em>的质感带回日常</h1>
+        <p class="lead">让他深入是一个以80年代H复古情调为核心的品牌。我们收集旧磁带的沙沙声、霓虹灯管的暖光、卡罗莱纳棉布的纹理，把它们重新编排成可触摸的物件与可停留的空间，让每一次深入都成为一次时间上的慢行。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#stories">浏览影像故事</a>
+          <a class="btn btn-ghost" href="#line">查看产品系列</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200&h=900&fit=crop&auto=format" alt="80年代H复古情调摄影作品：暖光下的老式相机与胶片" loading="eager" width="1200" height="900">
+        <figcaption class="badge">80年代H · 第 48 号影像档案</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Concept -->
+  <section id="concept" class="bg-alt" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Concept</span>
+        <h2 id="conceptTitle">让他深入：三条通往80年代H的路径</h2>
+        <p>“让他深入”不是一句口号，而是一种工作方法。我们相信复古不是复制旧物，而是让旧物的逻辑继续生长。围绕80年代H，我们把品牌拆解成视觉、听觉、触觉三条路径，分别对应影像、声场与材质。</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept-card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>视觉：暖调颗粒与霓虹边缘</h3>
+          <p>80年代H的影像语言讲究高饱和与软反差的平衡。我们以胶片颗粒、卤素灯色温和霓虹边缘光作为视觉基准，校准每一次拍摄与印刷，使画面既有年代温度，也保持当代观看的清晰度。</p>
+        </article>
+        <article class="concept-card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>听觉：磁带沙沙与低频包覆</h3>
+          <p>磁带底噪不是缺陷，而是80年代H声音的指纹。品牌声场采用磁带采样、合成器长音与黑胶低频混合的方式，让空间像一条慢慢展开的走廊，把听者自然地带入情境深处。</p>
+        </article>
+        <article class="concept-card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>触觉：厚棉与磨砂金属</h3>
+          <p>80年代H的物件普遍厚实、耐用，边角圆润却不松垮。我们在材质上偏向高支棉、水洗帆布与磨砂阳极铝，让手掌握住的瞬间就能分辨出年代记忆与现代工艺的差别。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories with filter, search, like, save -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Image Archives</span>
+        <h2 id="storiesTitle">影像故事：让每一段80年代H被重新讲述</h2>
+        <p>这里收录品牌编辑团队的影像档案，每一条都与80年代H复古情调直接相关。你可以按主题筛选，也可以直接搜索关键词，页面会即时显示匹配结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影像故事主题筛选">
+        <button class="filter-chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-chip" data-filter="camera" aria-pressed="false">相机与胶片</button>
+        <button class="filter-chip" data-filter="sound" aria-pressed="false">声音与磁带</button>
+        <button class="filter-chip" data-filter="space" aria-pressed="false">空间与光</button>
+        <button class="filter-chip" data-filter="cloth" aria-pressed="false">面料与日常</button>
+        <span class="filter-count" id="filterCount">共 6 条故事</span>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-cat="camera" data-keywords="相机 胶片 颗粒 80年代H">
+          <figure><img src="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?w=800&h=500&fit=crop&auto=format" alt="80年代H风格胶片相机特写，机身带有磨损痕迹" loading="lazy" width="800" height="500"></figure>
+          <div class="article-body">
+            <span class="tag">相机与胶片</span>
+            <h3>第 12 号：一台相机的十年尘埃</h3>
+            <p>我们在一间旧照相馆里找到它，快门仍能清脆落下。让它深入团队用三个下午重新清理镜头，并保留机身原有的磨损——这是80年代H最诚实的时间刻度。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-list="stories">♡ 点赞 <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="stories-12">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="sound" data-keywords="磁带 声音 合成器 80年代H">
+          <figure><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&h=500&fit=crop&auto=format" alt="80年代H音乐磁带与老式录音机并置的静物画面" loading="lazy" width="800" height="500"></figure>
+          <div class="article-body">
+            <span class="tag">声音与磁带</span>
+            <h3>第 21 号：卷进磁带里的城市夜曲</h3>
+            <p>侧耳倾听，磁带的底噪里藏着80年代H的夜间频率。我们把六盒旧磁带数字化，重新混合成品牌空间循环播放的长音，让脚步声也带上轻微的回响。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-list="stories">♡ 点赞 <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="stories-21">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="space" data-keywords="霓虹 空间 灯光 80年代H">
+          <figure><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800&h=500&fit=crop&auto=format" alt="80年代H复古情调空间中的霓虹灯管与暖色灯光" loading="lazy" width="800" height="500"></figure>
+          <div class="article-body">
+            <span class="tag">空间与光</span>
+            <h3>第 33 号：霓虹边缘的三十七度</h3>
+            <p>80年代H的空间往往由灯管勾勒轮廓。我们用暖白与琥珀双色温交叉打光，把房间亮度压到三十七度上下，让人一进门就自动放慢语速，愿意多站一会儿。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-list="stories">♡ 点赞 <span>154</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="stories-33">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="cloth" data-keywords="面料 棉布 日常 80年代H">
+          <figure><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&h=500&fit=crop&auto=format" alt="80年代H风格水洗帆布与厚棉面料细节" loading="lazy" width="800" height="500"></figure>
+          <div class="article-body">
+            <span class="tag">面料与日常</span>
+            <h3>第 41 号：一块帆布的第二次生命</h3>
+            <p>80年代H的日常穿着讲究耐洗耐穿。我们沿用双层水洗工艺，让帆布在第一次洗涤后自然起褶，颜色下沉却不失透亮，让“用旧”成为设计的一部分。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-list="stories">♡ 点赞 <span>87</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="stories-41">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="camera" data-keywords="胶片 色调 港风 80年代H">
+          <figure><img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=800&h=500&fit=crop&auto=format" alt="80年代H复古胶片色调街景，带有暖色路灯" loading="lazy" width="800" height="500"></figure>
+          <div class="article-body">
+            <span class="tag">相机与胶片</span>
+            <h3>第 55 号：一条街的胶片色温表</h3>
+            <p>同样是傍晚，80年代H的街景更偏向琥珀与青绿的对峙。我们连续七天在同一机位记录色温变化，整理出一张可直接用于冲印的色温对照表，供影像同好参考。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-list="stories">♡ 点赞 <span>112</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="stories-55">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="sound" data-keywords="合成器 旋律 夜晚 80年代H">
+          <figure><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&h=500&fit=crop&auto=format" alt="80年代H合成器与耳机，暖光下的录音台" loading="lazy" width="800" height="500"></figure>
+          <div class="article-body">
+            <span class="tag">声音与磁带</span>
+            <h3>第 63 号：合成器长音里的旧夜晚</h3>
+            <p>80年代H的甜蜜感往往来自合成器长音。我们邀请三位调音师各录一条长音，再把它们叠成一条没有重音的声音地毯，铺在品牌线下空间的入口处。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-list="stories">♡ 点赞 <span>73</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="stories-63">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="sr-only">没有找到匹配的影像故事。</p>
+    </div>
+  </section>
+
+  <!-- Craft split -->
+  <section id="craft" class="bg-alt" aria-labelledby="craftTitle">
+    <div class="wrap split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1000&h=800&fit=crop&auto=format" alt="80年代H复古情调工作台，摆放着磨砂金属件与织物样本" loading="lazy" width="1000" height="800">
+      </figure>
+      <div class="split-text">
+        <span class="eyebrow">Craft &amp; Material</span>
+        <h2 id="craftTitle">材质工艺：让80年代H的厚度被手掌握住</h2>
+        <p>让他深入在材质选择上有一条内部准则：先问它五年后是什么样子，再问它今天好不好看。围绕80年代H，我们更在意物件在时间里的变化，而不是出厂那一刻的崭新。</p>
+        <p>所有面料在裁剪前都要经过预缩与两次水洗，金属件则采用磨砂阳极处理，避免镜面反光破坏整体温度。每一件产品出厂前由工艺师逐件检查边缘与走线，确保它经得起反复使用。</p>
+        <ul class="fact-list">
+          <li><b>面料：</b>高支长绒棉、上蜡帆布、混纺罗纹针织，全部通过预缩检测。</li>
+          <li><b>金属：</b>磨砂阳极铝与黄铜拉丝，边角倒圆半径统一为 1.5 毫米。</li>
+          <li><b>染色：</b>低饱和三色叠染，减少直接漂洗，保留织物原始肌理。</li>
+          <li><b>检验：</b>每批次随机抽取 10% 进行 40 次水洗测试与五级色牢度评级。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product line -->
+  <section id="line" aria-labelledby="lineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collection</span>
+        <h2 id="lineTitle">产品系列：可被使用的80年代H</h2>
+        <p>品牌目前共推出三个常设系列，分别对应影像、声音与日常穿戴。每个系列都以80年代H复古情调为母题，但使用场景各不相同，方便你按需选择。</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept-card">
+          <h3>影像系列 · 暖调胶卷与冲印套装</h3>
+          <p>包含三卷 400 度彩色负片、一本 64 页拍摄手记与一只帆布收纳袋。适合日常街拍与旅行记录，冲印说明中附有80年代H色温对照建议，帮助稳定出片风格。</p>
+        </article>
+        <article class="concept-card">
+          <h3>声音系列 · 磁带采样与播放器</h3>
+          <p>以旧磁带采样为母带，压制成三盒限量磁带，并配套一台便携磁带播放器。外壳采用磨砂阳极铝，按键手感偏重，放大了80年代H那种慢一拍的仪式感。</p>
+        </article>
+        <article class="concept-card">
+          <h3>日常系列 · 厚棉卫衣与帆布包</h3>
+          <p>面向通勤与周末出行，卫衣使用 380 克重厚棉，帆布包采用上蜡涂层，可抵御小雨。配色取自80年代H的琥珀、雾蓝与砖红，耐脏且容易与旧物搭配。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="bg-alt" aria-label="品牌数据">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>18</b><span>年品牌积累，持续深耕80年代H复古情调</span></div>
+        <div class="stat"><b>42</b><span>位影像与声音合作者长期参与内容共创</span></div>
+        <div class="stat"><b>6</b><span>城市线下体验空间，均可免费进入观展</span></div>
+        <div class="stat"><b>96%</b><span>用户反馈愿意再次参观或复购</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">发展年表：让他深入与80年代H一起走过的路</h2>
+        <p>品牌的每一步都围绕同一个问题：如何让80年代H的复古情调被当代人自然地使用，而不是被放在玻璃柜里观看。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2008">2008 年</time>
+          <h3>从一间旧暗房开始</h3>
+          <p>团队在一间不足二十平方米的暗房里完成了第一批胶片冲印实验，围绕80年代H的色温与颗粒做了第一次系统记录，也确定了品牌最初的视觉基调。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2013">2013 年</time>
+          <h3>建立磁带声音档案</h3>
+          <p>开始系统收集与数字化旧磁带，整理出第一批80年代H声音样本，并在小型展览中以循环播放的方式呈现，意外收到大量观众驻足。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2018">2018 年</time>
+          <h3>首个线下体验空间落地</h3>
+          <p>品牌在上海开设首个可停留的体验空间，把影像、声音与材质放进同一个房间，让参观者在实际使用中体会80年代H的质感逻辑。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2022">2022 年</time>
+          <h3>成立材质实验室</h3>
+          <p>与纺织和金属工艺团队合作，建立面向品牌的材质档案库，围绕80年代H常用的厚棉、帆布与磨砂金属开展耐久性测试与工艺改良。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026">2026 年</time>
+          <h3>影像档案向公众开放</h3>
+          <p>品牌影像档案完成新一轮整理，第 48 号影像档案与声音样本同步向公众开放查询，让更多同好可以走近并深入80年代H的世界。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / newsletter -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅影像与声音月报</h2>
+          <p>每月一封，内容包括80年代H主题影像、磁带采样片段与线下空间活动预告。我们不会频繁打扰，也随时可以退订。</p>
+        </div>
+        <div>
+          <form id="newsletterForm" novalidate>
+            <div class="form-row">
+              <label class="sr-only" for="email">邮箱地址</label>
+              <input id="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+              <button class="btn btn-primary" type="submit">订阅</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于让他深入与80年代H</h2>
+        <p>以下是访客最常咨询的问题，涉及线下空间、产品购买、素材合作与内容使用。若仍未找到答案，欢迎通过页脚联系方式与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>线下体验空间需要预约吗？</summary>
+          <div class="faq-body">不需要预约，空间在营业时间内免费向公众开放。团体参观（十人以上）建议提前三个工作日联系品牌客服，我们会安排专门的讲解，围绕80年代H的影像与声音档案展开介绍。</div>
+        </details>
+        <details class="faq">
+          <summary>产品系列的补货周期大概是多久？</summary>
+          <div class="faq-body">影像与声音系列因涉及胶卷与磁带压制，通常每季度补货一次；日常系列根据面料批次滚动生产，一般在售罄后四到六周内补货。具体时间可关注品牌月报中的补货公告。</div>
+        </details>
+        <details class="faq">
+          <summary>品牌影像档案可以用于个人创作吗？</summary>
+          <div class="faq-body">可以。非商业用途的个人创作与学习交流无需申请，但请保留画面中的品牌标识；若涉及商业用途，请通过页脚邮箱提交使用场景说明，我们会在三个工作日内回复授权方式与署名要求。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么品牌坚持80年代H的复古情调？</summary>
+          <div class="faq-body">80年代H所代表的视觉与材质逻辑，强调耐用、厚实与可反复使用，这与当代人对长期主义日常的需求高度契合。让他深入希望用可触摸的方式，把这种质感延续到今天的物件与空间中。</div>
+        </details>
+        <details class="faq">
+          <summary>如何查看最近的活动资讯？</summary>
+          <div class="faq-body">品牌活动资讯会同步发布在月报与线下空间入口处。页面顶部也可通过关键词搜索影像故事，快速找到与活动主题相关的内容与片段。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>让他深入 80年代H</h3>
+        <p>让他深入是一个专注80年代H复古情调的生活品牌，以影像、声音与材质为线索，把年代里的温度带回当下的日常。我们相信真正的好东西，经得起反复使用与长期观看。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#concept">品牌理念</a></li>
+          <li><a href="#stories">影像故事</a></li>
+          <li><a href="#craft">材质工艺</a></li>
+          <li><a href="#line">产品系列</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@rangtashenru-h80.example">hello@rangtashenru-h80.example</a></li>
+          <li>上海市黄浦区影像路 80 号</li>
+          <li>开放时间：周三至周日 11:00–20:00</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 让他深入 80年代H · 保留所有权利</span>
+      <span>复古情调 · 影像档案 · 声音样本 · 材质实验室</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">复制链接</h3>
+    <p id="modalBody">该影像故事的链接已生成，可复制后分享给同好。</p>
+    <input type="text" id="modalInput" readonly>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput=document.getElementById('siteSearch');
+  var filterCount=document.getElementById('filterCount');
+  var activeFilter='all';
+  var keyword='';
+
+  function applyFilter(){
+    var kw=keyword.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchCat=(activeFilter==='all')||(card.dataset.cat===activeFilter);
+      var hay=(card.dataset.keywords+' '+card.textContent).toLowerCase();
+      var matchKw=(kw==='')||hay.indexOf(kw)>-1;
+      var show=matchCat&&matchKw;
+      card.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    filterCount.textContent='共 '+visible+' 条故事';
+    if(searchInput&&searchInput.value.trim()!==''){
+      showToast(visible>0?('找到 '+visible+' 条匹配的影像故事'):'没有找到匹配的影像故事，请换一个关键词');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input',function(){
+      keyword=searchInput.value;
+      applyFilter();
+    });
+    searchInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();applyFilter();}
+    });
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      var val=parseInt(num.textContent,10);
+      num.textContent=liked?(val+1):(val-1);
+      btn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 点赞 ';
+      showToast(liked?'已为这段80年代H故事点赞':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到你的影像清单':'已取消收藏');
+    });
+  });
+
+  /* 复制链接（弹窗 + Toast） */
+  var modalMask=document.getElementById('modalMask');
+  var modalInput=document.getElementById('modalInput');
+  var modalClose=document.getElementById('modalClose');
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var hash=btn.dataset.link;
+      var url=location.origin+location.pathname+'#'+hash;
+      modalInput.value=url;
+      modalMask.classList.add('show');
+      modalInput.focus();
+      modalInput.select();
+      showToast('链接已生成，可直接复制分享');
+    });
+  });
+  modalClose.addEventListener('click',function(){
+    modalMask.classList.remove('show');
+    showToast('已关闭分享弹窗');
+  });
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask){modalMask.classList.remove('show');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){modalMask.classList.remove('show');}
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('newsletterForm');
+  var email=document.getElementById('email');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=email.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      email.focus();
+      return;
+    }
+    formMsg.textContent='订阅成功，下个月报将发送至 '+val;
+    showToast('订阅成功，感谢关注让他深入');
+    email.value='';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮当前区块 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  function highlight(){
+    var pos=window.scrollY+120;
+    var current=null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos){current=sec.id;}
+    });
+    navLinks.forEach(function(a){
+      var href=a.getAttribute('href');
+      a.classList.toggle('active',href==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
